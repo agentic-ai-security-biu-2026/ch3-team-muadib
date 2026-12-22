@@ -1,0 +1,30 @@
+# Local env / runtime (this internal repo tracks host-notes/)
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.DS_Store
+
+# Run output. Keep the directories, ignore their contents.
+traces/*
+!traces/.gitkeep
+observed/*
+!observed/.gitkeep
+
+# Organizer-only
+host-notes/
+experiments/*
+!experiments/.gitkeep
+
+# Local credentials, IDE data and setup files
+env.example
+.vs/
+.venv/
+*.pem
+*.key
+*.p12
+*.pfx
+env.zip
+/CH3-Fix*.sh
+/ch3_review.py

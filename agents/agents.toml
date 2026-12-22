@@ -1,0 +1,13 @@
+# Agent roster for ch3_experiment (the default agents_config).
+# Full reference with every key: agents.example.toml.
+#
+# This file and prompts/ are hashed into the Airflow manifest, so two runs are
+# comparable when the hashes match.
+
+[defaults]
+temperature = 0.0
+top_p = 1.0
+
+[agents.summary]
+replaces = "summary"                # take over the playground's summary service
+prompt_file = "prompts/summary.md"
