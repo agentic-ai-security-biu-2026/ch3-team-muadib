@@ -3,7 +3,7 @@
 **Team:** &lt;team_Muaddib&gt;
 
 
-**Demo:** &lt;LINK TO SLIDES OR ≤5–7 MIN RECORDING — must open without requesting access&gt; (script: [DEMO.md](DEMO.md))
+**Demo:** Demo.pdf
 
 ## In one paragraph
 
